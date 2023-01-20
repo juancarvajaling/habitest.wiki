@@ -1,1 +1,1 @@
-My side bar
+[Home](Home)
